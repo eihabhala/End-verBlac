@@ -1,0 +1,10 @@
+name: market-django
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - django
+      - djangorestframework
+      - aiohttp
